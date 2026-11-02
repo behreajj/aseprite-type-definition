@@ -1640,8 +1640,9 @@ end
 ---@field autofit integer|Align Gets or sets the autofit alignment.
 ---@field bounds Rectangle Gets or sets the dialog bounds.
 ---@field data {[string]: boolean|string|integer|number|Color|Color[]} Data stored by dialog widgets.
----@field sizeHint Size Gets the size hint.
+---@field sizeHint Size Gets the minimum size (without cutoff) of the dialog window.
 ---@NOTE TODO What does Dialog:menuItem, Dialog:showMenu do?
+---@NOTE SEE https://github.com/aseprite/aseprite/issues/6120 about dialog size hint changes.
 Dialog = {
     ---Appends a button to the dialog.
     ---@param dialog Dialog
