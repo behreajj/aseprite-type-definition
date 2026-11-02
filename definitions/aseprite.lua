@@ -1597,7 +1597,7 @@ Cel = {}
 ---@field hsvSaturation number Gets or sets the HSV saturation.
 ---@field hsvValue number Gets or sets the HSV value.
 ---@field hue number Gets or sets the hue.
----@field index integer Gets or sets the nearest or exact match palette index for this color. Index may be greater than a byte in size, [0, 255].
+---@field index integer Gets or sets the nearest or exact match palette index for this color. Index may be greater than a byte in size, [0, 255]. Gets the *first* result, and so may not be appropriate for palettes with duplicate swatches.
 ---@field lightness number Gets or sets the HSL lightness.
 ---@field red integer Gets or sets the red color channel.
 ---@field rgbaPixel integer Gets a 32-bit pixel for RGB color mode (0xAABBGGRR).
