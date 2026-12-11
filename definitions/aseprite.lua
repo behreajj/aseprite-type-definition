@@ -151,6 +151,8 @@ app = {
     clipboard = {
         ---Gets or sets clipboard content.
         ---Selection may refer to invalid sprite state and throw error.
+        ---For indexed color mode, assigning a table with both image and
+        ---palette data may lead to error or invalid sprite state after paste.
         content =
             undefined --[[@as {image: Image|nil, palette:Palette|nil, selection: Selection|nil, text:string|nil, tileset:Tileset|nil}]],
 
@@ -743,7 +745,7 @@ app = {
         end,
 
         ---Rotates an element by an angle in degrees.
-        ---@param options {target: "mask", angle: integer, ui: boolean}
+        ---@param options {target: "mask", angle: integer}
         Rotate = function(options)
         end,
 
